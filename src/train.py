@@ -274,10 +274,10 @@ def run_training(
     scaler_reg = StandardScaler()
     X_train_scaled = scaler_reg.fit_transform(X_train)
     lr_l2 = LogisticRegression(
-        alpha=1.0, l1_ratio=0.0, solver="saga", random_state=42, max_iter=2000
+        l1_ratio=0.0, solver="saga", random_state=42, max_iter=2000
     ).fit(X_train_scaled, y_train)
     lr_l1 = LogisticRegression(
-        alpha=1.0, l1_ratio=1.0, solver="saga", random_state=42, max_iter=2000
+        l1_ratio=1.0, solver="saga", random_state=42, max_iter=2000
     ).fit(X_train_scaled, y_train)
 
     l2_zeros = int((lr_l2.coef_[0] == 0).sum())
