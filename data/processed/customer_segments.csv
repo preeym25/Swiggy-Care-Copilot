@@ -1,0 +1,1049 @@
+customer_id,segment
+C0001,High-Value
+C0002,High-Value
+C0003,New Occasional
+C0004,New Occasional
+C0006,New Occasional
+C0010,High-Value
+C0011,Loyal Regulars
+C0012,New Occasional
+C0013,High-Value
+C0014,Loyal Regulars
+C0015,New Occasional
+C0016,High-Value
+C0019,Loyal Regulars
+C0020,High-Value
+C0021,New Occasional
+C0022,High-Value
+C0023,New Occasional
+C0024,New Occasional
+C0025,New Occasional
+C0026,Loyal Regulars
+C0027,Loyal Regulars
+C0028,Loyal Regulars
+C0029,High-Value
+C0030,High-Value
+C0031,Loyal Regulars
+C0032,Loyal Regulars
+C0033,New Occasional
+C0034,High-Value
+C0035,Loyal Regulars
+C0036,Loyal Regulars
+C0037,New Occasional
+C0038,New Occasional
+C0039,New Occasional
+C0040,New Occasional
+C0042,Loyal Regulars
+C0043,High-Value
+C0044,New Occasional
+C0045,New Occasional
+C0046,New Occasional
+C0047,Loyal Regulars
+C0049,Loyal Regulars
+C0050,New Occasional
+C0051,New Occasional
+C0053,New Occasional
+C0054,Loyal Regulars
+C0055,High-Value
+C0056,Loyal Regulars
+C0057,New Occasional
+C0058,New Occasional
+C0059,High-Value
+C0060,High-Value
+C0061,New Occasional
+C0062,New Occasional
+C0063,Loyal Regulars
+C0065,Loyal Regulars
+C0066,High-Value
+C0067,Loyal Regulars
+C0068,New Occasional
+C0069,Loyal Regulars
+C0070,High-Value
+C0071,Loyal Regulars
+C0072,High-Value
+C0073,New Occasional
+C0074,High-Value
+C0075,New Occasional
+C0076,New Occasional
+C0077,High-Value
+C0078,New Occasional
+C0079,High-Value
+C0080,Loyal Regulars
+C0081,High-Value
+C0082,New Occasional
+C0083,Loyal Regulars
+C0084,High-Value
+C0085,New Occasional
+C0086,Loyal Regulars
+C0087,Loyal Regulars
+C0088,Loyal Regulars
+C0089,Loyal Regulars
+C0090,Loyal Regulars
+C0091,New Occasional
+C0092,Loyal Regulars
+C0093,Loyal Regulars
+C0094,Loyal Regulars
+C0095,New Occasional
+C0096,Loyal Regulars
+C0097,High-Value
+C0099,Loyal Regulars
+C0100,Loyal Regulars
+C0101,New Occasional
+C0102,Loyal Regulars
+C0103,Loyal Regulars
+C0105,New Occasional
+C0106,Loyal Regulars
+C0107,Loyal Regulars
+C0108,High-Value
+C0109,Loyal Regulars
+C0110,Loyal Regulars
+C0111,High-Value
+C0112,New Occasional
+C0113,High-Value
+C0115,High-Value
+C0116,Loyal Regulars
+C0117,High-Value
+C0118,Loyal Regulars
+C0119,Loyal Regulars
+C0120,New Occasional
+C0121,Loyal Regulars
+C0122,New Occasional
+C0123,Loyal Regulars
+C0124,Loyal Regulars
+C0125,Loyal Regulars
+C0126,New Occasional
+C0128,Loyal Regulars
+C0129,New Occasional
+C0130,High-Value
+C0131,New Occasional
+C0132,Loyal Regulars
+C0133,High-Value
+C0134,High-Value
+C0135,New Occasional
+C0136,New Occasional
+C0137,New Occasional
+C0138,High-Value
+C0139,New Occasional
+C0141,New Occasional
+C0142,New Occasional
+C0143,New Occasional
+C0144,High-Value
+C0145,New Occasional
+C0146,New Occasional
+C0148,Loyal Regulars
+C0149,Loyal Regulars
+C0150,Loyal Regulars
+C0151,New Occasional
+C0152,New Occasional
+C0153,High-Value
+C0154,Loyal Regulars
+C0155,New Occasional
+C0156,New Occasional
+C0157,Loyal Regulars
+C0158,Loyal Regulars
+C0159,Loyal Regulars
+C0160,High-Value
+C0162,Loyal Regulars
+C0164,New Occasional
+C0165,Loyal Regulars
+C0166,Loyal Regulars
+C0167,New Occasional
+C0168,High-Value
+C0172,New Occasional
+C0173,New Occasional
+C0175,Loyal Regulars
+C0178,High-Value
+C0179,Loyal Regulars
+C0180,High-Value
+C0181,Loyal Regulars
+C0183,Loyal Regulars
+C0184,Loyal Regulars
+C0185,New Occasional
+C0186,Loyal Regulars
+C0187,Loyal Regulars
+C0188,New Occasional
+C0189,High-Value
+C0190,High-Value
+C0191,High-Value
+C0192,New Occasional
+C0194,New Occasional
+C0195,Loyal Regulars
+C0196,Loyal Regulars
+C0198,New Occasional
+C0199,New Occasional
+C0200,New Occasional
+C0201,Loyal Regulars
+C0202,Loyal Regulars
+C0203,High-Value
+C0204,Loyal Regulars
+C0206,Loyal Regulars
+C0207,New Occasional
+C0208,High-Value
+C0212,High-Value
+C0213,Loyal Regulars
+C0214,New Occasional
+C0215,Loyal Regulars
+C0216,High-Value
+C0218,Loyal Regulars
+C0219,Loyal Regulars
+C0220,New Occasional
+C0221,High-Value
+C0222,New Occasional
+C0223,New Occasional
+C0224,New Occasional
+C0225,Loyal Regulars
+C0226,Loyal Regulars
+C0227,Loyal Regulars
+C0229,New Occasional
+C0230,New Occasional
+C0231,Loyal Regulars
+C0232,New Occasional
+C0233,Loyal Regulars
+C0234,New Occasional
+C0236,Loyal Regulars
+C0237,Loyal Regulars
+C0238,High-Value
+C0240,Loyal Regulars
+C0241,New Occasional
+C0242,High-Value
+C0243,High-Value
+C0244,High-Value
+C0245,Loyal Regulars
+C0246,High-Value
+C0247,High-Value
+C0248,High-Value
+C0250,Loyal Regulars
+C0251,Loyal Regulars
+C0252,High-Value
+C0253,Loyal Regulars
+C0255,New Occasional
+C0256,New Occasional
+C0258,Loyal Regulars
+C0259,High-Value
+C0262,High-Value
+C0263,New Occasional
+C0264,New Occasional
+C0265,High-Value
+C0266,High-Value
+C0267,Loyal Regulars
+C0268,New Occasional
+C0269,High-Value
+C0270,Loyal Regulars
+C0271,Loyal Regulars
+C0273,Loyal Regulars
+C0274,New Occasional
+C0276,New Occasional
+C0279,New Occasional
+C0282,New Occasional
+C0283,Loyal Regulars
+C0284,New Occasional
+C0285,New Occasional
+C0288,Loyal Regulars
+C0289,New Occasional
+C0290,New Occasional
+C0291,New Occasional
+C0293,High-Value
+C0294,New Occasional
+C0295,High-Value
+C0296,New Occasional
+C0297,Loyal Regulars
+C0298,New Occasional
+C0299,New Occasional
+C0300,New Occasional
+C0301,High-Value
+C0302,Loyal Regulars
+C0303,New Occasional
+C0304,Loyal Regulars
+C0305,High-Value
+C0306,New Occasional
+C0307,New Occasional
+C0308,New Occasional
+C0309,New Occasional
+C0310,Loyal Regulars
+C0313,New Occasional
+C0314,New Occasional
+C0315,New Occasional
+C0316,High-Value
+C0317,New Occasional
+C0318,Loyal Regulars
+C0319,New Occasional
+C0320,New Occasional
+C0321,New Occasional
+C0322,New Occasional
+C0323,Loyal Regulars
+C0324,High-Value
+C0325,New Occasional
+C0326,New Occasional
+C0327,Loyal Regulars
+C0328,High-Value
+C0329,High-Value
+C0330,High-Value
+C0331,Loyal Regulars
+C0332,High-Value
+C0333,Loyal Regulars
+C0334,Loyal Regulars
+C0335,New Occasional
+C0336,New Occasional
+C0337,New Occasional
+C0338,New Occasional
+C0339,High-Value
+C0340,High-Value
+C0341,New Occasional
+C0342,Loyal Regulars
+C0343,New Occasional
+C0344,New Occasional
+C0345,High-Value
+C0348,Loyal Regulars
+C0349,High-Value
+C0350,High-Value
+C0351,New Occasional
+C0352,High-Value
+C0353,High-Value
+C0354,Loyal Regulars
+C0355,Loyal Regulars
+C0356,Loyal Regulars
+C0357,Loyal Regulars
+C0358,High-Value
+C0359,New Occasional
+C0361,Loyal Regulars
+C0362,New Occasional
+C0363,Loyal Regulars
+C0364,New Occasional
+C0365,Loyal Regulars
+C0366,Loyal Regulars
+C0368,New Occasional
+C0369,High-Value
+C0370,High-Value
+C0371,Loyal Regulars
+C0372,New Occasional
+C0373,Loyal Regulars
+C0374,New Occasional
+C0376,Loyal Regulars
+C0377,High-Value
+C0378,New Occasional
+C0379,Loyal Regulars
+C0380,High-Value
+C0381,New Occasional
+C0382,High-Value
+C0383,Loyal Regulars
+C0384,Loyal Regulars
+C0385,New Occasional
+C0386,High-Value
+C0387,New Occasional
+C0388,Loyal Regulars
+C0389,Loyal Regulars
+C0390,Loyal Regulars
+C0391,Loyal Regulars
+C0392,High-Value
+C0393,High-Value
+C0394,High-Value
+C0395,High-Value
+C0396,High-Value
+C0397,New Occasional
+C0398,Loyal Regulars
+C0399,Loyal Regulars
+C0400,New Occasional
+C0401,New Occasional
+C0403,High-Value
+C0404,New Occasional
+C0406,Loyal Regulars
+C0407,New Occasional
+C0408,High-Value
+C0410,Loyal Regulars
+C0411,Loyal Regulars
+C0412,Loyal Regulars
+C0413,New Occasional
+C0414,Loyal Regulars
+C0415,High-Value
+C0416,New Occasional
+C0417,Loyal Regulars
+C0418,High-Value
+C0419,New Occasional
+C0420,Loyal Regulars
+C0421,New Occasional
+C0422,High-Value
+C0423,Loyal Regulars
+C0424,New Occasional
+C0426,High-Value
+C0427,Loyal Regulars
+C0428,High-Value
+C0430,Loyal Regulars
+C0433,New Occasional
+C0434,Loyal Regulars
+C0435,Loyal Regulars
+C0436,New Occasional
+C0437,New Occasional
+C0438,New Occasional
+C0440,New Occasional
+C0441,New Occasional
+C0442,New Occasional
+C0443,Loyal Regulars
+C0444,High-Value
+C0445,Loyal Regulars
+C0446,High-Value
+C0447,New Occasional
+C0448,New Occasional
+C0449,New Occasional
+C0450,Loyal Regulars
+C0451,High-Value
+C0452,High-Value
+C0453,New Occasional
+C0454,High-Value
+C0455,New Occasional
+C0456,Loyal Regulars
+C0457,New Occasional
+C0458,New Occasional
+C0459,Loyal Regulars
+C0460,High-Value
+C0461,High-Value
+C0462,High-Value
+C0463,Loyal Regulars
+C0464,High-Value
+C0466,New Occasional
+C0467,New Occasional
+C0468,Loyal Regulars
+C0469,Loyal Regulars
+C0471,New Occasional
+C0473,Loyal Regulars
+C0474,High-Value
+C0475,High-Value
+C0476,High-Value
+C0478,Loyal Regulars
+C0479,Loyal Regulars
+C0480,Loyal Regulars
+C0483,High-Value
+C0484,Loyal Regulars
+C0485,High-Value
+C0486,Loyal Regulars
+C0487,Loyal Regulars
+C0488,Loyal Regulars
+C0489,New Occasional
+C0490,Loyal Regulars
+C0491,Loyal Regulars
+C0492,Loyal Regulars
+C0493,New Occasional
+C0494,New Occasional
+C0495,High-Value
+C0498,Loyal Regulars
+C0499,Loyal Regulars
+C0500,High-Value
+C0501,High-Value
+C0502,Loyal Regulars
+C0503,Loyal Regulars
+C0504,New Occasional
+C0506,New Occasional
+C0507,High-Value
+C0508,Loyal Regulars
+C0509,Loyal Regulars
+C0510,Loyal Regulars
+C0511,New Occasional
+C0512,Loyal Regulars
+C0513,New Occasional
+C0514,Loyal Regulars
+C0515,Loyal Regulars
+C0516,New Occasional
+C0517,High-Value
+C0519,Loyal Regulars
+C0520,Loyal Regulars
+C0521,New Occasional
+C0523,Loyal Regulars
+C0524,High-Value
+C0525,Loyal Regulars
+C0526,High-Value
+C0527,New Occasional
+C0528,Loyal Regulars
+C0529,High-Value
+C0530,Loyal Regulars
+C0531,Loyal Regulars
+C0532,High-Value
+C0533,High-Value
+C0534,Loyal Regulars
+C0535,New Occasional
+C0536,High-Value
+C0539,Loyal Regulars
+C0540,New Occasional
+C0541,New Occasional
+C0542,High-Value
+C0543,New Occasional
+C0544,New Occasional
+C0545,Loyal Regulars
+C0546,Loyal Regulars
+C0547,Loyal Regulars
+C0548,High-Value
+C0549,New Occasional
+C0550,Loyal Regulars
+C0551,Loyal Regulars
+C0553,New Occasional
+C0555,Loyal Regulars
+C0556,New Occasional
+C0557,High-Value
+C0558,High-Value
+C0559,Loyal Regulars
+C0560,Loyal Regulars
+C0561,New Occasional
+C0563,Loyal Regulars
+C0564,Loyal Regulars
+C0565,New Occasional
+C0566,New Occasional
+C0567,High-Value
+C0568,Loyal Regulars
+C0569,High-Value
+C0570,Loyal Regulars
+C0571,New Occasional
+C0572,Loyal Regulars
+C0573,New Occasional
+C0574,High-Value
+C0575,New Occasional
+C0576,Loyal Regulars
+C0578,New Occasional
+C0579,New Occasional
+C0580,Loyal Regulars
+C0581,Loyal Regulars
+C0582,High-Value
+C0583,New Occasional
+C0584,High-Value
+C0586,New Occasional
+C0587,Loyal Regulars
+C0588,High-Value
+C0589,Loyal Regulars
+C0590,New Occasional
+C0591,Loyal Regulars
+C0592,New Occasional
+C0593,Loyal Regulars
+C0594,Loyal Regulars
+C0595,High-Value
+C0596,High-Value
+C0597,Loyal Regulars
+C0598,High-Value
+C0599,Loyal Regulars
+C0600,High-Value
+C0601,High-Value
+C0602,Loyal Regulars
+C0603,High-Value
+C0604,High-Value
+C0606,Loyal Regulars
+C0607,Loyal Regulars
+C0608,New Occasional
+C0610,Loyal Regulars
+C0611,Loyal Regulars
+C0612,Loyal Regulars
+C0613,Loyal Regulars
+C0614,High-Value
+C0615,Loyal Regulars
+C0616,Loyal Regulars
+C0617,Loyal Regulars
+C0618,Loyal Regulars
+C0619,New Occasional
+C0620,Loyal Regulars
+C0622,New Occasional
+C0623,New Occasional
+C0624,High-Value
+C0625,High-Value
+C0626,High-Value
+C0627,New Occasional
+C0628,Loyal Regulars
+C0629,Loyal Regulars
+C0630,High-Value
+C0631,Loyal Regulars
+C0633,New Occasional
+C0634,High-Value
+C0635,High-Value
+C0637,New Occasional
+C0638,New Occasional
+C0640,New Occasional
+C0641,New Occasional
+C0642,New Occasional
+C0643,High-Value
+C0644,Loyal Regulars
+C0645,Loyal Regulars
+C0646,Loyal Regulars
+C0647,Loyal Regulars
+C0648,High-Value
+C0649,High-Value
+C0650,Loyal Regulars
+C0651,Loyal Regulars
+C0652,New Occasional
+C0653,New Occasional
+C0654,New Occasional
+C0655,New Occasional
+C0656,High-Value
+C0657,Loyal Regulars
+C0658,New Occasional
+C0659,Loyal Regulars
+C0660,New Occasional
+C0661,Loyal Regulars
+C0662,Loyal Regulars
+C0663,New Occasional
+C0664,Loyal Regulars
+C0666,Loyal Regulars
+C0667,Loyal Regulars
+C0668,Loyal Regulars
+C0671,Loyal Regulars
+C0672,Loyal Regulars
+C0673,High-Value
+C0674,Loyal Regulars
+C0675,Loyal Regulars
+C0676,New Occasional
+C0677,New Occasional
+C0678,Loyal Regulars
+C0679,High-Value
+C0680,New Occasional
+C0681,Loyal Regulars
+C0682,High-Value
+C0683,New Occasional
+C0684,New Occasional
+C0686,High-Value
+C0688,New Occasional
+C0689,Loyal Regulars
+C0690,New Occasional
+C0692,New Occasional
+C0693,High-Value
+C0694,High-Value
+C0695,New Occasional
+C0696,New Occasional
+C0697,New Occasional
+C0698,High-Value
+C0699,High-Value
+C0700,New Occasional
+C0701,Loyal Regulars
+C0702,High-Value
+C0703,Loyal Regulars
+C0704,New Occasional
+C0705,Loyal Regulars
+C0706,High-Value
+C0707,Loyal Regulars
+C0708,High-Value
+C0709,Loyal Regulars
+C0710,New Occasional
+C0711,Loyal Regulars
+C0712,New Occasional
+C0713,Loyal Regulars
+C0714,New Occasional
+C0715,New Occasional
+C0716,Loyal Regulars
+C0717,Loyal Regulars
+C0718,New Occasional
+C0719,Loyal Regulars
+C0721,New Occasional
+C0722,Loyal Regulars
+C0723,Loyal Regulars
+C0724,Loyal Regulars
+C0725,New Occasional
+C0726,Loyal Regulars
+C0727,High-Value
+C0728,New Occasional
+C0729,High-Value
+C0730,High-Value
+C0732,New Occasional
+C0733,Loyal Regulars
+C0734,High-Value
+C0735,New Occasional
+C0736,Loyal Regulars
+C0737,Loyal Regulars
+C0738,High-Value
+C0739,New Occasional
+C0740,Loyal Regulars
+C0741,Loyal Regulars
+C0742,Loyal Regulars
+C0743,New Occasional
+C0744,New Occasional
+C0745,New Occasional
+C0746,Loyal Regulars
+C0747,High-Value
+C0748,New Occasional
+C0749,High-Value
+C0750,New Occasional
+C0751,High-Value
+C0752,New Occasional
+C0753,High-Value
+C0754,Loyal Regulars
+C0755,Loyal Regulars
+C0756,High-Value
+C0757,New Occasional
+C0758,High-Value
+C0759,New Occasional
+C0760,High-Value
+C0761,High-Value
+C0762,High-Value
+C0763,High-Value
+C0765,New Occasional
+C0766,Loyal Regulars
+C0767,New Occasional
+C0768,High-Value
+C0769,High-Value
+C0770,New Occasional
+C0772,New Occasional
+C0773,Loyal Regulars
+C0774,Loyal Regulars
+C0775,High-Value
+C0776,Loyal Regulars
+C0777,Loyal Regulars
+C0778,New Occasional
+C0779,Loyal Regulars
+C0780,Loyal Regulars
+C0781,Loyal Regulars
+C0782,High-Value
+C0783,New Occasional
+C0784,Loyal Regulars
+C0786,Loyal Regulars
+C0787,New Occasional
+C0788,Loyal Regulars
+C0789,High-Value
+C0790,Loyal Regulars
+C0791,Loyal Regulars
+C0792,Loyal Regulars
+C0793,Loyal Regulars
+C0794,Loyal Regulars
+C0795,New Occasional
+C0796,High-Value
+C0797,Loyal Regulars
+C0798,Loyal Regulars
+C0799,High-Value
+C0800,New Occasional
+C0802,Loyal Regulars
+C0803,High-Value
+C0804,New Occasional
+C0805,New Occasional
+C0806,Loyal Regulars
+C0807,New Occasional
+C0809,Loyal Regulars
+C0811,High-Value
+C0812,New Occasional
+C0813,Loyal Regulars
+C0814,New Occasional
+C0815,High-Value
+C0816,New Occasional
+C0817,New Occasional
+C0818,High-Value
+C0819,New Occasional
+C0820,High-Value
+C0821,New Occasional
+C0823,New Occasional
+C0824,New Occasional
+C0825,High-Value
+C0826,New Occasional
+C0828,Loyal Regulars
+C0829,Loyal Regulars
+C0830,New Occasional
+C0831,High-Value
+C0832,High-Value
+C0833,Loyal Regulars
+C0834,New Occasional
+C0837,New Occasional
+C0838,Loyal Regulars
+C0839,Loyal Regulars
+C0840,Loyal Regulars
+C0841,New Occasional
+C0842,New Occasional
+C0843,New Occasional
+C0844,Loyal Regulars
+C0845,Loyal Regulars
+C0846,Loyal Regulars
+C0849,High-Value
+C0850,New Occasional
+C0851,Loyal Regulars
+C0852,New Occasional
+C0853,New Occasional
+C0854,High-Value
+C0855,New Occasional
+C0856,New Occasional
+C0857,High-Value
+C0859,High-Value
+C0860,Loyal Regulars
+C0861,Loyal Regulars
+C0862,New Occasional
+C0863,New Occasional
+C0864,Loyal Regulars
+C0865,Loyal Regulars
+C0866,New Occasional
+C0867,New Occasional
+C0868,High-Value
+C0869,New Occasional
+C0870,High-Value
+C0871,Loyal Regulars
+C0872,Loyal Regulars
+C0873,High-Value
+C0874,Loyal Regulars
+C0876,New Occasional
+C0877,High-Value
+C0878,High-Value
+C0879,New Occasional
+C0881,New Occasional
+C0882,Loyal Regulars
+C0883,High-Value
+C0884,Loyal Regulars
+C0885,High-Value
+C0886,High-Value
+C0888,Loyal Regulars
+C0889,High-Value
+C0890,Loyal Regulars
+C0892,New Occasional
+C0893,High-Value
+C0894,New Occasional
+C0895,New Occasional
+C0897,Loyal Regulars
+C0898,New Occasional
+C0899,Loyal Regulars
+C0900,New Occasional
+C0901,High-Value
+C0902,Loyal Regulars
+C0904,High-Value
+C0905,New Occasional
+C0906,High-Value
+C0907,New Occasional
+C0908,Loyal Regulars
+C0910,High-Value
+C0911,Loyal Regulars
+C0912,New Occasional
+C0913,High-Value
+C0914,High-Value
+C0915,Loyal Regulars
+C0917,Loyal Regulars
+C0918,Loyal Regulars
+C0919,New Occasional
+C0920,Loyal Regulars
+C0921,Loyal Regulars
+C0922,New Occasional
+C0923,Loyal Regulars
+C0924,Loyal Regulars
+C0925,High-Value
+C0926,High-Value
+C0927,Loyal Regulars
+C0928,Loyal Regulars
+C0929,Loyal Regulars
+C0930,New Occasional
+C0931,Loyal Regulars
+C0932,New Occasional
+C0935,Loyal Regulars
+C0936,Loyal Regulars
+C0937,New Occasional
+C0938,High-Value
+C0939,Loyal Regulars
+C0940,New Occasional
+C0942,High-Value
+C0943,Loyal Regulars
+C0944,New Occasional
+C0945,Loyal Regulars
+C0946,New Occasional
+C0947,Loyal Regulars
+C0948,Loyal Regulars
+C0949,High-Value
+C0950,Loyal Regulars
+C0951,Loyal Regulars
+C0952,High-Value
+C0953,New Occasional
+C0954,New Occasional
+C0955,High-Value
+C0956,New Occasional
+C0957,Loyal Regulars
+C0958,New Occasional
+C0959,Loyal Regulars
+C0960,New Occasional
+C0961,Loyal Regulars
+C0962,High-Value
+C0963,Loyal Regulars
+C0966,Loyal Regulars
+C0967,Loyal Regulars
+C0968,New Occasional
+C0969,New Occasional
+C0970,New Occasional
+C0972,New Occasional
+C0973,High-Value
+C0974,New Occasional
+C0975,New Occasional
+C0976,New Occasional
+C0977,Loyal Regulars
+C0978,New Occasional
+C0979,New Occasional
+C0980,Loyal Regulars
+C0981,Loyal Regulars
+C0982,Loyal Regulars
+C0983,New Occasional
+C0984,High-Value
+C0985,Loyal Regulars
+C0987,New Occasional
+C0988,New Occasional
+C0989,Loyal Regulars
+C0990,New Occasional
+C0991,High-Value
+C0992,Loyal Regulars
+C0993,Loyal Regulars
+C0994,Loyal Regulars
+C0995,New Occasional
+C0996,New Occasional
+C0997,Loyal Regulars
+C0998,Loyal Regulars
+C0999,High-Value
+C1000,Loyal Regulars
+C1002,High-Value
+C1003,Loyal Regulars
+C1004,New Occasional
+C1005,Loyal Regulars
+C1006,New Occasional
+C1007,New Occasional
+C1008,High-Value
+C1009,Loyal Regulars
+C1010,Loyal Regulars
+C1011,High-Value
+C1014,Loyal Regulars
+C1015,Loyal Regulars
+C1016,New Occasional
+C1017,Loyal Regulars
+C1018,Loyal Regulars
+C1019,Loyal Regulars
+C1020,New Occasional
+C1021,High-Value
+C1022,High-Value
+C1023,Loyal Regulars
+C1024,New Occasional
+C1025,High-Value
+C1027,High-Value
+C1028,High-Value
+C1030,High-Value
+C1031,High-Value
+C1033,Loyal Regulars
+C1034,New Occasional
+C1035,Loyal Regulars
+C1036,New Occasional
+C1038,Loyal Regulars
+C1039,Loyal Regulars
+C1040,New Occasional
+C1041,Loyal Regulars
+C1043,New Occasional
+C1044,Loyal Regulars
+C1045,High-Value
+C1046,New Occasional
+C1047,Loyal Regulars
+C1048,Loyal Regulars
+C1049,Loyal Regulars
+C1050,Loyal Regulars
+C1051,New Occasional
+C1052,New Occasional
+C1053,Loyal Regulars
+C1054,Loyal Regulars
+C1056,High-Value
+C1058,Loyal Regulars
+C1059,High-Value
+C1061,New Occasional
+C1062,High-Value
+C1063,High-Value
+C1064,Loyal Regulars
+C1065,New Occasional
+C1066,Loyal Regulars
+C1067,High-Value
+C1068,New Occasional
+C1069,Loyal Regulars
+C1070,Loyal Regulars
+C1071,High-Value
+C1072,New Occasional
+C1074,Loyal Regulars
+C1075,New Occasional
+C1076,High-Value
+C1077,High-Value
+C1078,Loyal Regulars
+C1079,High-Value
+C1080,Loyal Regulars
+C1082,Loyal Regulars
+C1083,High-Value
+C1084,Loyal Regulars
+C1085,High-Value
+C1086,Loyal Regulars
+C1087,New Occasional
+C1088,High-Value
+C1089,New Occasional
+C1090,New Occasional
+C1091,New Occasional
+C1092,New Occasional
+C1093,High-Value
+C1094,Loyal Regulars
+C1095,Loyal Regulars
+C1096,Loyal Regulars
+C1097,High-Value
+C1098,Loyal Regulars
+C1101,New Occasional
+C1102,Loyal Regulars
+C1103,High-Value
+C1104,High-Value
+C1105,New Occasional
+C1106,New Occasional
+C1107,New Occasional
+C1110,New Occasional
+C1111,High-Value
+C1113,Loyal Regulars
+C1114,Loyal Regulars
+C1115,Loyal Regulars
+C1116,Loyal Regulars
+C1118,High-Value
+C1119,New Occasional
+C1120,Loyal Regulars
+C1121,Loyal Regulars
+C1122,New Occasional
+C1123,High-Value
+C1124,High-Value
+C1125,New Occasional
+C1126,Loyal Regulars
+C1127,Loyal Regulars
+C1128,New Occasional
+C1129,New Occasional
+C1131,High-Value
+C1132,Loyal Regulars
+C1134,Loyal Regulars
+C1135,Loyal Regulars
+C1138,Loyal Regulars
+C1139,New Occasional
+C1140,Loyal Regulars
+C1141,New Occasional
+C1142,High-Value
+C1143,Loyal Regulars
+C1144,New Occasional
+C1145,Loyal Regulars
+C1146,New Occasional
+C1147,Loyal Regulars
+C1148,New Occasional
+C1149,New Occasional
+C1151,High-Value
+C1152,Loyal Regulars
+C1153,Loyal Regulars
+C1154,Loyal Regulars
+C1155,Loyal Regulars
+C1156,Loyal Regulars
+C1157,Loyal Regulars
+C1159,High-Value
+C1160,New Occasional
+C1161,High-Value
+C1162,High-Value
+C1163,New Occasional
+C1164,High-Value
+C1165,High-Value
+C1166,Loyal Regulars
+C1167,New Occasional
+C1168,High-Value
+C1170,New Occasional
+C1171,Loyal Regulars
+C1172,New Occasional
+C1173,New Occasional
+C1174,New Occasional
+C1177,New Occasional
+C1178,High-Value
+C1179,New Occasional
+C1180,New Occasional
+C1181,Loyal Regulars
+C1182,New Occasional
+C1183,Loyal Regulars
+C1184,High-Value
+C1185,High-Value
+C1186,New Occasional
+C1187,Loyal Regulars
+C1188,High-Value
+C1189,New Occasional
+C1190,Loyal Regulars
+C1191,Loyal Regulars
+C1192,High-Value
+C1193,High-Value
+C1194,High-Value
+C1195,New Occasional
+C1196,New Occasional
+C1197,High-Value
+C1198,High-Value
+C1199,Loyal Regulars
+C1200,New Occasional
