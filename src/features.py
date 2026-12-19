@@ -12,7 +12,6 @@ ONE_HOT_COLUMNS = [
     "cuisine_category",
     "payment_mode",
     "weather",
-    "distance_band",
 ]
 FEATURE_AUDIT_HEADING = "## Feature Engineering Audit Notes (Task 6)"
 
@@ -67,7 +66,8 @@ def append_feature_audit_notes(audit_path: str = os.path.join("docs", "data_audi
         f"{FEATURE_AUDIT_HEADING}\n\n"
         "- **Distance Bin Edges (`distance_band`):** `delivery_distance_km` (observed range `0.4`–`14.0` km) "
         "is binned with edges `[0.0, 2.0, 5.0, 8.0, inf]` into `0-2km` (hyperlocal), `2-5km` (standard), "
-        "`5-8km` (extended), and `8km+` (long-haul), then one-hot encoded.\n"
+        "`5-8km` (extended), and `8km+` (long-haul), retained as the `distance_band` column in "
+        "`orders_features.csv` and one-hot encoded during Part B modelling.\n"
         "- **Why Alphabetical Encoding Fails (`membership_level_code`):** Alphabetical encoding (such as default "
         "`LabelEncoder`) maps `Basic -> 0`, `Gold -> 1`, `Silver -> 2`, which places `Gold` between `Basic` and "
         "`Silver` and breaks true tier order (`Basic < Silver < Gold`). Explicit ordinal mapping "

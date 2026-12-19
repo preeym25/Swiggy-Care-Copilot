@@ -44,10 +44,16 @@ Run all commands from inside `Swiggy-Care-Copilot` with `.venv` activated:
    - `data/raw/tickets.csv` (900 support tickets across 6 categories)
    - `data/raw/policies.md` (Care Policy Handbook, `P01`–`P12`)
 
-2. Verify data loading via the data module:
+2. Verify data loading, audit, and cleaning:
 
    ```powershell
    python -m src.data
+   ```
+
+3. Build engineered features (`data/processed/orders_features.csv`):
+
+   ```powershell
+   python -m src.features
    ```
 
 ## Repository layout

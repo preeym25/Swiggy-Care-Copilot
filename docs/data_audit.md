@@ -52,7 +52,7 @@
 
 ## Feature Engineering Audit Notes (Task 6)
 
-- **Distance Bin Edges (`distance_band`):** `delivery_distance_km` (observed range `0.4`–`14.0` km) is binned with edges `[0.0, 2.0, 5.0, 8.0, inf]` into `0-2km` (hyperlocal), `2-5km` (standard), `5-8km` (extended), and `8km+` (long-haul), then one-hot encoded.
+- **Distance Bin Edges (`distance_band`):** `delivery_distance_km` (observed range `0.4`–`14.0` km) is binned with edges `[0.0, 2.0, 5.0, 8.0, inf]` into `0-2km` (hyperlocal), `2-5km` (standard), `5-8km` (extended), and `8km+` (long-haul), retained as the `distance_band` column in `orders_features.csv` and one-hot encoded during Part B modelling.
 - **Why Alphabetical Encoding Fails (`membership_level_code`):** Alphabetical encoding (such as default `LabelEncoder`) maps `Basic -> 0`, `Gold -> 1`, `Silver -> 2`, which places `Gold` between `Basic` and `Silver` and breaks true tier order (`Basic < Silver < Gold`). Explicit ordinal mapping (`Basic: 0, Silver: 1, Gold: 2`) preserves tier ordering.
 - **Why Scaling Waits Until Part B:** Fitting scalers (e.g., `StandardScaler`) before the train/test split leaks test-set mean and variance into training features. Unscaled numeric features and retained IDs (`order_id`, `customer_id`) plus target (`refund_requested`) are saved so Part B fits scaling inside the training pipeline only.
 - **Known Simplification:** Part A median imputation (`restaurant_rating`, `customer_age`) and IQR outlier fences (`is_high_value_order`) are computed across the full deduplicated dataset rather than per-fold, `membership_level_code` treats tier gaps (`0, 1, 2`) as equidistant, and `customer_id` is retained without customer-level temporal aggregates (requiring group/time-aware splitting in Part B).
