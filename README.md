@@ -68,6 +68,12 @@ Run all commands from inside `Swiggy-Care-Copilot` with `.venv` activated:
    python -m src.train
    ```
 
+6. Clean tickets, train TF-IDF and MiniLM + PyTorch ticket classifiers, and write the text report (`models/ticket_tfidf_v1.pkl`, `models/ticket_mlp_v1.pt`, `docs/text_report.md`):
+
+   ```powershell
+   python -m src.text
+   ```
+
 ## Repository layout
 
 ```text
