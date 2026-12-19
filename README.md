@@ -56,6 +56,18 @@ Run all commands from inside `Swiggy-Care-Copilot` with `.venv` activated:
    python -m src.features
    ```
 
+4. Build K-Means customer segments (`data/processed/orders_model.csv`, `data/processed/customer_segments.csv`, `models/segmenter.pkl`):
+
+   ```powershell
+   python -m src.segments
+   ```
+
+5. Train, tune, and evaluate refund-risk models (`models/model_v1.pkl`, `models/model_v2.pkl`, `models/model_registry.md`, `docs/modelling_report.md`):
+
+   ```powershell
+   python -m src.train
+   ```
+
 ## Repository layout
 
 ```text
