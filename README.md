@@ -74,6 +74,18 @@ Run all commands from inside `Swiggy-Care-Copilot` with `.venv` activated:
    python -m src.text
    ```
 
+7. Build and evaluate the policy chunk store (`data/processed/policy_store.json`):
+
+   ```powershell
+   python -m src.rag
+   ```
+
+8. Run the policy RAG hallucination check and write `docs/rag_report.md`:
+
+   ```powershell
+   python -m src.llm
+   ```
+
 ## Repository layout
 
 ```text
