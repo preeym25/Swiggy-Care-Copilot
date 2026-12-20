@@ -86,6 +86,12 @@ Run all commands from inside `Swiggy-Care-Copilot` with `.venv` activated:
    python -m src.llm
    ```
 
+9. Run the Part E care agent scripted session and scenario evaluation (`docs/agent_report.md`):
+
+   ```powershell
+   python -m src.agent
+   ```
+
 ## Repository layout
 
 ```text
