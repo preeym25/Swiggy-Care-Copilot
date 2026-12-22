@@ -14,24 +14,34 @@ MODEL_PATHS = {
 SEGMENTS_PATH = os.path.join("data", "processed", "customer_segments.csv")
 SEGMENTER_PATH = os.path.join("models", "segmenter.pkl")
 
+_MODEL_CACHE: dict[str, object] = {}
+_SEGMENT_LOOKUP_CACHE: dict[str, dict[str, str]] = {}
+_SEGMENTER_CACHE: dict[str, dict] = {}
+
 
 def load_model(version: str = "v2"):
     """Load a serialized refund-risk model ('v1' or 'v2') via joblib."""
     key = version.lower().strip()
     if key not in MODEL_PATHS:
         raise ValueError(f"Unknown model version '{version}'. Expected one of {sorted(MODEL_PATHS)}.")
-    return joblib.load(MODEL_PATHS[key])
+    if key not in _MODEL_CACHE:
+        _MODEL_CACHE[key] = joblib.load(MODEL_PATHS[key])
+    return _MODEL_CACHE[key]
 
 
 def _load_segment_lookup(segments_path: str = SEGMENTS_PATH) -> dict[str, str]:
     """Load customer_id -> segment lookup table."""
-    seg_df = pd.read_csv(segments_path)
-    return dict(zip(seg_df["customer_id"], seg_df["segment"]))
+    if segments_path not in _SEGMENT_LOOKUP_CACHE:
+        seg_df = pd.read_csv(segments_path)
+        _SEGMENT_LOOKUP_CACHE[segments_path] = dict(zip(seg_df["customer_id"], seg_df["segment"]))
+    return _SEGMENT_LOOKUP_CACHE[segments_path]
 
 
 def _infer_missing_segments(df: pd.DataFrame, segmenter_path: str = SEGMENTER_PATH) -> pd.Series:
     """Fallback to the saved K-Means segmenter for unseen customer_ids."""
-    bundle = joblib.load(segmenter_path)
+    if segmenter_path not in _SEGMENTER_CACHE:
+        _SEGMENTER_CACHE[segmenter_path] = joblib.load(segmenter_path)
+    bundle = _SEGMENTER_CACHE[segmenter_path]
     cols = bundle["feature_cols"]
     scaled = bundle["scaler"].transform(df[cols])
     clusters = bundle["kmeans"].predict(scaled)
